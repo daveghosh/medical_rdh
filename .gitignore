@@ -1,0 +1,25 @@
+# Keys — never commit private material
+data/keys/
+*.pem
+*.bin
+
+# Output images
+data/output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

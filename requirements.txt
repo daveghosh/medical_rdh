@@ -1,0 +1,22 @@
+# Core cryptography
+cryptography>=41.0.0       # AES-256-GCM, ECDSA (P-256), SHA-256
+
+# Image processing
+Pillow>=10.0.0             # PNG/TIFF read/write
+numpy>=1.24.0              # Pixel array manipulation
+pydicom>=2.4.0             # DICOM file parsing
+
+# CLI
+click>=8.1.0
+
+# Utilities
+rich>=13.0.0               # Pretty terminal output
+pydantic>=2.0.0            # Metadata validation / schemas
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Notebook demo
+jupyter>=1.0.0
+matplotlib>=3.7.0
